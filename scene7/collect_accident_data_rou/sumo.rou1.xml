@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <route id="route_0" edges="-2_normal -2_warning_1 -2_warning_2 -2_taper -2_work -2_recovery -2_normal_after -8" />
+  <flow id="demo_passenger_lane1" type="vehicle.audi.a2.cz" begin="0.00" end="180.00" route="route_0" departLane="1" departSpeed="max" departPos="base" vehsPerHour="900" />
+  <flow id="demo_passenger_lane2" type="vehicle.audi.a2.cz" begin="0.00" end="180.00" route="route_0" departLane="2" departSpeed="max" departPos="base" vehsPerHour="1600" />
+  <flow id="demo_passenger_lane3" type="vehicle.audi.a2.cz" begin="0.00" end="180.00" route="route_0" departLane="3" departSpeed="max" departPos="base" vehsPerHour="900" />
+  <flow id="demo_truck_lane1" type="vehicle.carlamotors.carlacola.cz" begin="0.00" end="180.00" route="route_0" departLane="1" departSpeed="max" departPos="base" vehsPerHour="100" />
+  <flow id="demo_truck_lane2" type="vehicle.carlamotors.carlacola.cz" begin="0.00" end="180.00" route="route_0" departLane="2" departSpeed="max" departPos="base" vehsPerHour="100" />
+  <flow id="demo_truck_lane3" type="vehicle.carlamotors.carlacola.cz" begin="0.00" end="180.00" route="route_0" departLane="3" departSpeed="max" departPos="base" vehsPerHour="100" />
+</routes>

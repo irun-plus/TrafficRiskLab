@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <vType id="risk.pedestrian.adult"
+           vClass="pedestrian"
+           length="0.50"
+           width="0.50"
+           maxSpeed="1.90"
+           color="255,0,0"/>
+    <vType id="risk.ebike.lateral"
+           vClass="bicycle"
+           length="1.80"
+           width="0.60"
+           maxSpeed="7.50"
+           accel="1.30"
+           decel="4.50"
+           sigma="0.35"
+           speedFactor="1.00"
+           jmIgnoreFoeProb="0.85"
+           color="255,128,0"/>
+    <vType id="risk.ebike.crosswalk"
+           vClass="pedestrian"
+           length="1.80"
+           width="0.60"
+           maxSpeed="4.50"
+           color="255,128,0"/>
+    <vType id="risk.occluder.truck"
+           vClass="truck"
+           length="7.50"
+           width="2.50"
+           height="3.00"
+           maxSpeed="8.00"
+           accel="1.00"
+           decel="4.50"
+           sigma="0.20"
+           color="95,95,95"/>
+    <route id="main_eastbound" edges="main_w_c main_c_e"/>
+    <route id="main_westbound" edges="main_e_c main_c_w"/>
+    <route id="south_to_north" edges="side_s_c side_c_n"/>
+    <route id="north_to_south" edges="side_n_c side_c_s"/>
+    <vehicle id="occluder_truck_0"
+             type="vehicle.carlamotors.carlacola"
+             route="main_eastbound"
+             depart="0.00"
+             departLane="2"
+             departPos="170.00"
+             departSpeed="6.00"
+             color="128,128,128"/>
+    <flow id="bg_eastbound_pre"
+          type="vehicle.audi.a2"
+          route="main_eastbound"
+          begin="0.00"
+          end="6.00"
+          period="6.00"
+          departLane="free"
+          departSpeed="12.00"
+          color="128,128,128"/>
+    <flow id="bg_westbound"
+          type="vehicle.audi.a2"
+          route="main_westbound"
+          begin="0.00"
+          end="8.00"
+          period="8.00"
+          departLane="free"
+          departSpeed="11.00"
+          color="128,128,128"/>
+    <vehicle id="ego_ghost_pedestrian"
+             type="vehicle.audi.tt"
+             route="main_eastbound"
+             depart="18.00"
+             departLane="3"
+             departPos="85.00"
+             departSpeed="12.20"
+             color="128,128,128"/>
+    <person id="risk_pedestrian_ghost"
+            type="risk.pedestrian.adult"
+            depart="23.00"
+            departPos="52.00"
+            color="255,0,0">
+        <walk edges="side_n_c side_c_s" arrivalPos="8.00" speed="1.80"/>
+    </person>
+    <person id="risk_ebike_with_pedestrian_n2s"
+            type="risk.ebike.crosswalk"
+            depart="24.70"
+            departPos="48.00"
+            color="255,128,0">
+        <walk edges="side_n_c side_c_s" arrivalPos="8.00" speed="4.20"/>
+    </person>
+    <vehicle id="gap_follow_vehicle_case1"
+             type="vehicle.audi.a2"
+             route="main_eastbound"
+             depart="30.00"
+             departLane="3"
+             departPos="120.00"
+             departSpeed="11.50"
+             color="128,128,128"/>
+    <vehicle id="ego_lateral_ebike"
+             type="vehicle.audi.tt"
+             route="main_eastbound"
+             depart="38.00"
+             departLane="3"
+             departPos="125.00"
+             departSpeed="12.00"
+             color="128,128,128"/>
+    <person id="risk_ebike_lateral"
+            type="risk.ebike.crosswalk"
+            depart="44.50"
+            departPos="25.00"
+            color="255,128,0">
+        <walk edges="side_s_c side_c_n" arrivalPos="8.00" speed="4.20"/>
+    </person>
+    <vehicle id="gap_follow_vehicle_case2"
+             type="vehicle.audi.a2"
+             route="main_eastbound"
+             depart="51.00"
+             departLane="3"
+             departPos="120.00"
+             departSpeed="12.00"
+             color="128,128,128"/>
+    <flow id="bg_eastbound_post"
+          type="vehicle.audi.a2"
+          route="main_eastbound"
+          begin="64.00"
+          end="95.00"
+          period="9.00"
+          departLane="free"
+          departSpeed="11.50"
+          color="128,128,128"/>
+    <vehicle id="side_local_vehicle_0"
+             type="vehicle.audi.a2"
+             route="north_to_south"
+             depart="68.00"
+             departLane="1"
+             departSpeed="5.50"
+             color="128,128,128"/>
+</routes>

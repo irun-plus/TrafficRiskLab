@@ -1,0 +1,36 @@
+# Third-party notices
+
+## CARLA / SUMO co-simulation
+
+The integration code in `scene*/sumo_integration/`, synchronization scripts
+and related vehicle blueprint mappings include or adapt components from the
+[CARLA project](https://github.com/carla-simulator/carla/tree/master/Co-Simulation/Sumo).
+Original file headers are retained where present. The following notice covers
+the upstream portions, including code adapted in other scripts.
+
+Copyright (c) 2020 Computer Vision Center (CVC) at the Universitat Autonoma de
+Barcelona (UAB).
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## External software
+
+SUMO, TraCI, CARLA, Veins and OMNeT++ are installed separately. Their respective
+licenses apply. This repository does not distribute simulation binaries or
+external project datasets.

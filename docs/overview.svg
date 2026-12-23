@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="TrafficRiskLab, two vehicles approaching a junction">
+<defs>
+ <linearGradient id="sky" x2="1" y2="0.35"><stop stop-color="#081629"/><stop offset="1" stop-color="#103244"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#88ceea" opacity=".12"/></pattern>
+ <g id="car"><rect x="-32" y="-14" width="64" height="28" rx="8"/><path d="M-20 -10H16L21 0 16 10H-20L-23 0Z" fill="#102235"/><rect x="-13" y="-10" width="22" height="20" rx="3"/><path d="M28 -9v5m0 8v5" stroke="white" stroke-width="3"/></g>
+</defs>
+<rect width="1200" height="340" rx="18" fill="url(#sky)"/>
+<rect width="1200" height="340" rx="18" fill="url(#grid)"/>
+<g transform="translate(920 164) rotate(-23)">
+ <path d="M-313 0H396 M0 -420V410" stroke="#52758b" stroke-width="124"/>
+ <path d="M-314 0H396 M0 -420V410" stroke="#172c40" stroke-width="120"/>
+ <path d="M-307 0H-70 M70 0H396 M0 -420V-70 M0 70V410" stroke="#89a2b3" stroke-width="2" stroke-dasharray="14 12"/>
+ <path d="M-285 29H-23 Q28 29 28 -21V-234" stroke="#44e7cd" stroke-width="4" fill="none" stroke-dasharray="7 7"/>
+ <path d="M-29 -280V279" fill="none" stroke="#ffab70" stroke-width="4" stroke-dasharray="7 7"/>
+ <circle cx="-29" cy="29" r="44" stroke="#ffb57e" stroke-width="1.5" fill="#ffb57e" fill-opacity=".09"/><circle cx="-29" cy="29" r="12" fill="#ffd7a4"/>
+ <use href="#car" fill="#44e7cd" transform="translate(-156 29)"/>
+ <use href="#car" fill="#ffab70" transform="translate(-29 -95) rotate(90)"/>
+</g>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+ <rect x="64" y="61" width="38" height="5" rx="2" fill="#50dec9"/>
+ <text x="118" y="70" font-size="16" letter-spacing="3.5" fill="#92d7d4" font-weight="bold">MICROSCOPIC SIMULATION</text>
+ <text x="58" y="168" font-size="78" fill="#f3f8fd" font-weight="bold" letter-spacing="-3.6">Traffic<tspan fill="#52e1ca">Risk</tspan>Lab</text>
+ <text x="64" y="219" font-size="25" fill="#c4d6e5">From traffic conflicts to measured responses</text>
+ <text x="65" y="282" font-family="monospace" font-size="17" letter-spacing="2.5" fill="#9ab7d0">SUMO  /  TraCI  /  PYTHON</text>
+</g></svg>

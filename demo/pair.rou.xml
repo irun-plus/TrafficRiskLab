@@ -1,0 +1,6 @@
+<routes>
+    <vType id="car" length="5" minGap="0" sigma="0" speedFactor="1.0" maxSpeed="30"/>
+    <route id="straight" edges="A0B0"/>
+    <vehicle id="lead" route="straight" type="car" depart="0" departPos="72" departSpeed="20" color="255,162,94"/>
+    <vehicle id="ego" route="straight" type="car" depart="0" departPos="40" departSpeed="20" color="28,208,186"/>
+</routes>

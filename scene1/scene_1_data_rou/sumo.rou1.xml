@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <route edges="-2 -8"  id="route_0"/>
+    <flow id="routeFlow_0" type="vehicle.audi.a2" begin="0.00" departLane="1" route="route_0" end="36000000.00"  vehsPerHour="2500" departSpeed="18" departPos="130"/>
+    <flow id="routeFlow_1" type="vehicle.jeep.wrangler_rubicon" begin="0.00" departLane="2" route="route_0" end="36000000.00"  vehsPerHour="2500" departSpeed="18" departPos="130"/>
+    <flow id="routeFlow_2" type="vehicle.audi.a2" begin="0.00" departLane="3" route="route_0" end="36000000.00"  vehsPerHour="2500" departSpeed="18" departPos="130"/>
+    <flow id="routeFlow_3" type="vehicle.carlamotors.carlacola" begin="0.00" departLane="1" route="route_0" end="36000000.00" vehsPerHour="2000" departSpeed="18" departPos="130"/>
+    <flow id="routeFlow_4" type="vehicle.carlamotors.carlacola" begin="0.00" departLane="2" route="route_0" end="36000000.00" vehsPerHour="2000" departSpeed="18" departPos="130"/>
+    <flow id="routeFlow_5" type="vehicle.mitsubishi.fusorosa" begin="0.00" departLane="3" route="route_0" end="36000000.00" vehsPerHour="350" departSpeed="18" departPos="130"/>
+</routes>

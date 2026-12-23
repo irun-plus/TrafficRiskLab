@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+    <route id="route_WE" edges="WE"/>
+    <route id="route_EW" edges="EW"/>
+    <vehicle id="parked_1" type="vehicle.audi.a2" route="route_WE"
+             depart="0.0" departLane="0" departPos="47.0"
+             departPosLat="-1.55" departSpeed="0" color="255,255,0">
+        <stop lane="WE_0" endPos="47.0" duration="1000" parking="false"/>
+    </vehicle>
+    <vehicle id="parked_2" type="vehicle.audi.a2" route="route_WE"
+             depart="0.1" departLane="0" departPos="53.0"
+             departPosLat="-1.55" departSpeed="0" color="255,255,0">
+        <stop lane="WE_0" endPos="53.0" duration="1000" parking="false"/>
+    </vehicle>
+    <vehicle id="parked_3" type="vehicle.audi.a2" route="route_WE"
+             depart="0.2" departLane="0" departPos="59.0"
+             departPosLat="-1.55" departSpeed="0" color="255,255,0">
+        <stop lane="WE_0" endPos="59.0" duration="1000" parking="false"/>
+    </vehicle>
+    <vehicle id="west_east_main" type="vehicle.audi.a2" route="route_WE"
+             depart="1.0" departLane="0" departPos="0"
+             departPosLat="1.55" departSpeed="4.2" color="255,255,0">
+        <stop lane="WE_0" endPos="58.0" duration="1000" parking="false"/>
+    </vehicle>
+    <vehicle id="east_west_main" type="vehicle.audi.a2" route="route_EW"
+             depart="3.0" departLane="0" departPos="0"
+             departPosLat="-1.55" departSpeed="5.0" color="255,255,0">
+        <stop lane="EW_0" endPos="41.5" duration="1000" parking="false"/>
+    </vehicle>
+</routes>

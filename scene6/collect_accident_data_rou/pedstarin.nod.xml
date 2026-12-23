@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <node id="west" x="-240.00" y="0.00" type="dead_end"/>
+    <node id="center" x="0.00" y="0.00" type="priority" radius="12.00"/>
+    <node id="east" x="240.00" y="0.00" type="dead_end"/>
+    <node id="south" x="0.00" y="-80.00" type="dead_end"/>
+    <node id="north" x="0.00" y="80.00" type="dead_end"/>
+</nodes>

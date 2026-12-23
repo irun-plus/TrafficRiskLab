@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<types>
+    <type id="urban_main"
+          priority="5"
+          numLanes="2"
+          speed="13.89"
+          width="3.20"
+          spreadType="right"
+          sidewalkWidth="2.50"
+          bikeLaneWidth="1.50"
+          allow="passenger truck bus coach delivery emergency authority evehicle motorcycle"/>
+    <type id="urban_access"
+          priority="2"
+          numLanes="1"
+          speed="6.94"
+          width="3.20"
+          spreadType="right"
+          sidewalkWidth="2.50"
+          allow="passenger delivery emergency authority evehicle motorcycle bicycle"/>
+</types>

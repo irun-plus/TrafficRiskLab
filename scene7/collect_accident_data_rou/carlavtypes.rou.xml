@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="vehicle.audi.a2.cz" length="3.7186214923858643" width="1.7924479246139526" height="1.5354934930801392" vClass="passenger" maxSpeed="60" carFollowModel="IDM" accel="2.6" decel="4.5" sigma="0.2" laneChangeModel="SL2015" minGap="3" lcStrategic="3.0" lcAssertive="1.2" lcImpatience="0.0" lcCooperative="1.0" lcSpeedGain="0.2" lcKeepRight="0.2" lcTimeToImpatience="30" />
+  <vType id="vehicle.carlamotors.carlacola.cz" length="5.1992292404174805" width="2.6150190830230713" height="2.4768505096435547" vClass="truck" maxSpeed="60" carFollowModel="IDM" accel="1.6" decel="4.5" sigma="0.2" laneChangeModel="SL2015" minGap="3" lcStrategic="3.0" lcAssertive="1.0" lcImpatience="0.0" lcCooperative="1.0" lcSpeedGain="0.2" lcKeepRight="0.2" lcTimeToImpatience="30" />
+</routes>

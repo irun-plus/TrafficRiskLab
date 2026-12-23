@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="urban_passenger" vClass="passenger" length="4.60" width="1.85" maxSpeed="6.94" accel="1.50" decel="3.00" emergencyDecel="6.00" minGap="1.20" sigma="0.55" carFollowModel="IDM" laneChangeModel="SL2015" color="40,110,210"/>
+    <vType id="urban_service" vClass="truck" length="7.00" width="2.45" maxSpeed="5.56" accel="1.00" decel="2.50" emergencyDecel="5.00" minGap="1.60" sigma="0.65" carFollowModel="IDM" laneChangeModel="SL2015" color="230,145,45"/>
+    <vType id="urban_bicycle" vClass="bicycle" length="1.80" width="0.60" maxSpeed="3.50" accel="0.80" decel="2.50" emergencyDecel="4.00" minGap="0.60" sigma="0.70" color="45,170,90"/>
+    <vType id="urban_ebike" vClass="bicycle" length="1.90" width="0.65" maxSpeed="4.50" accel="1.00" decel="2.80" emergencyDecel="4.50" minGap="0.60" sigma="0.65" color="25,135,110"/>
+    <route id="eastbound_upper_school_hospital" edges="11#0"/>
+    <route id="westbound_lower_station_mall" edges="-11#0"/>
+    <flow id="upper_eastbound_through" type="urban_passenger" begin="0.00" end="1800.00" route="eastbound_upper_school_hospital" departLane="0" departSpeed="max" vehsPerHour="620"/>
+    <flow id="lower_westbound_through" type="urban_passenger" begin="0.00" end="1800.00" route="westbound_lower_station_mall" departLane="0" departSpeed="max" vehsPerHour="560"/>
+    <flow id="upper_school_pickup_all_day" type="urban_passenger" begin="0.00" end="1800.00" route="eastbound_upper_school_hospital" departLane="0" departSpeed="max" vehsPerHour="55">
+        <stop lane="11#0_1" endPos="118.00" duration="8.00"/>
+    </flow>
+    <flow id="lower_station_kissride_all_day" type="urban_passenger" begin="0.00" end="1800.00" route="westbound_lower_station_mall" departLane="0" departSpeed="max" vehsPerHour="50">
+        <stop lane="-11#0_1" endPos="48.00" duration="8.00"/>
+    </flow>
+    <flow id="upper_curbside_parking_all_day" type="urban_passenger" begin="0.00" end="1800.00" route="eastbound_upper_school_hospital" departLane="1" departSpeed="max" vehsPerHour="70">
+        <stop lane="11#0_1" endPos="92.00" duration="18.00"/>
+    </flow>
+    <flow id="lower_curbside_parking_all_day" type="urban_passenger" begin="0.00" end="1800.00" route="westbound_lower_station_mall" departLane="1" departSpeed="max" vehsPerHour="65">
+        <stop lane="-11#0_1" endPos="92.00" duration="18.00"/>
+    </flow>
+    <flow id="upper_bicycle_school_hospital" type="urban_bicycle" begin="0.00" end="1800.00" route="eastbound_upper_school_hospital" departLane="2" departSpeed="max" vehsPerHour="180"/>
+    <flow id="lower_bicycle_station_mall" type="urban_bicycle" begin="0.00" end="1800.00" route="westbound_lower_station_mall" departLane="2" departSpeed="max" vehsPerHour="160"/>
+    <personFlow id="ped_school_hospital_eastbound" begin="0.00" end="1800.00" period="18.00">
+        <walk edges="11#0"/>
+    </personFlow>
+    <personFlow id="ped_station_mall_westbound" begin="0.00" end="1800.00" period="22.00">
+        <walk edges="-11#0"/>
+    </personFlow>
+    <flow id="upper_hospital_service" type="urban_service" begin="60.00" end="1740.00" route="eastbound_upper_school_hospital" departLane="0" departSpeed="max" vehsPerHour="40">
+        <stop lane="11#0_1" endPos="58.00" duration="10.00"/>
+    </flow>
+    <flow id="lower_mall_service" type="urban_service" begin="60.00" end="1740.00" route="westbound_lower_station_mall" departLane="0" departSpeed="max" vehsPerHour="35">
+        <stop lane="-11#0_1" endPos="126.00" duration="10.00"/>
+    </flow>
+    <flow id="upper_ebike_school_hospital_peak" type="urban_ebike" begin="300.00" end="900.00" route="eastbound_upper_school_hospital" departLane="2" departSpeed="max" vehsPerHour="180"/>
+    <flow id="upper_school_dismissal_pickup_peak" type="urban_passenger" begin="300.00" end="900.00" route="eastbound_upper_school_hospital" departLane="0" departSpeed="max" vehsPerHour="110">
+        <stop lane="11#0_1" endPos="118.00" duration="12.00"/>
+    </flow>
+    <flow id="upper_curbside_school_peak" type="urban_passenger" begin="300.00" end="900.00" route="eastbound_upper_school_hospital" departLane="1" departSpeed="max" vehsPerHour="80">
+        <stop lane="11#0_1" endPos="132.00" duration="16.00"/>
+    </flow>
+    <personFlow id="ped_school_dismissal_peak" begin="300.00" end="900.00" period="7.50">
+        <walk edges="11#0"/>
+    </personFlow>
+    <flow id="lower_ebike_station_mall_peak" type="urban_ebike" begin="900.00" end="1500.00" route="westbound_lower_station_mall" departLane="2" departSpeed="max" vehsPerHour="220"/>
+    <flow id="lower_mall_station_dropoff_peak" type="urban_passenger" begin="900.00" end="1500.00" route="westbound_lower_station_mall" departLane="0" departSpeed="max" vehsPerHour="120">
+        <stop lane="-11#0_1" endPos="126.00" duration="12.00"/>
+    </flow>
+    <flow id="lower_curbside_mall_peak" type="urban_passenger" begin="900.00" end="1500.00" route="westbound_lower_station_mall" departLane="1" departSpeed="max" vehsPerHour="85">
+        <stop lane="-11#0_1" endPos="132.00" duration="16.00"/>
+    </flow>
+    <personFlow id="ped_station_mall_peak" begin="900.00" end="1500.00" period="8.50">
+        <walk edges="-11#0"/>
+    </personFlow>
+</routes>

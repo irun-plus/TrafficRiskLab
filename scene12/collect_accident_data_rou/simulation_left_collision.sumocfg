@@ -1,0 +1,23 @@
+<configuration>
+    <input>
+        <net-file value="scene.net.xml"/>
+        <route-files value="carlavtypes.rou.xml,risk_left_collision.rou.xml,risk_left_collision_background.rou.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="140"/>
+        <step-length value="0.05"/>
+    </time>
+    <gui_only>
+        <gui-settings-file value="osm.view.xml"/>
+	<delay value="5"/>
+    </gui_only>
+    <output>
+        <collision-output value="risk_left_collision_collisions.xml"/>
+    </output>
+    <processing>
+        <collision.mingap-factor value="0"/>
+        <collision.check-junctions value="true"/>
+        <collision.action value="warn"/>
+    </processing>
+</configuration>

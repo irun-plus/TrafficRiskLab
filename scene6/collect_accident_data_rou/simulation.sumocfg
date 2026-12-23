@@ -1,0 +1,17 @@
+<configuration>
+    <input>
+        <net-file value="pedstarin.net.xml"/>
+        <route-files value="carlavtypes.rou.xml,sumo.rou1.xml"/>
+    </input>
+    <time>
+        <begin value="0"/>
+        <end value="120"/>
+    </time>
+    <gui_only>
+        <gui-settings-file value="osm.view.xml"/>
+    </gui_only>
+    <processing>
+        <collision.mingap-factor value="0"/>
+        <collision.action value="remove"/>
+    </processing>
+</configuration>

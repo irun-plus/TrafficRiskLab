@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <node id="W_WE" x="0.0" y="0.0" type="dead_end"/>
+    <node id="E_WE" x="100.0" y="0.0" type="dead_end"/>
+    <node id="W_EW" x="0.0" y="0.0" type="dead_end"/>
+    <node id="E_EW" x="100.0" y="0.0" type="dead_end"/>
+</nodes>

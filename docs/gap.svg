@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" font-family="DejaVu Sans,Arial,sans-serif" fill="#23374b" font-size="19">
+<rect width="1200" height="420" fill="#f3f7fa" rx="16"/>
+<text x="56" y="52" font-size="26" font-weight="bold">Following gap (m)</text>
+<text x="56" y="83" font-size="17" fill="#47647e">Controlled slowdown  /  20 to 5 m/s  /  50 ms steps</text>
+<g font-size="19" font-weight="bold"><text x="680" y="57" fill="#007c73">●  0.5 s response</text><text x="920" y="57" fill="#bf4a1f">●  2.5 s response</text></g>
+<path d="M90 330h1030" stroke="#cad8e3"/><text x="65" y="336" text-anchor="end">0</text>
+<path d="M90 258h1030" stroke="#cad8e3"/><text x="65" y="264" text-anchor="end">10</text>
+<path d="M90 186h1030" stroke="#cad8e3"/><text x="65" y="192" text-anchor="end">20</text>
+<path d="M90 114h1030" stroke="#cad8e3"/><text x="65" y="120" text-anchor="end">30</text>
+<text x="90" y="366" text-anchor="middle">0</text>
+<text x="296" y="366" text-anchor="middle">2</text>
+<text x="502" y="366" text-anchor="middle">4</text>
+<text x="708" y="366" text-anchor="middle">6</text>
+<text x="914" y="366" text-anchor="middle">8</text>
+<text x="1120" y="366" text-anchor="middle">10</text>
+<path d="M296 112V330" stroke="#7793a9" stroke-dasharray="5 6" stroke-width="2"/><text x="309" y="132" font-size="16" fill="#50697e">Lead brakes</text>
+<polyline points="95,136 116,136 136,136 157,136 178,136 198,136 219,136 239,136 260,136 281,136 301,136 322,137 342,140 363,144 384,149 404,156 425,165 445,175 466,186 487,199 507,213 528,229 548,246 569,264 590,282 610,300 631,317 651,332" fill="none" stroke="#bf4a1f" stroke-width="5" stroke-linejoin="round"/>
+<polyline points="95,136 116,136 136,136 157,136 178,136 198,136 219,136 239,136 260,136 281,136 301,136 322,137 342,140 363,143 384,147 404,150 425,154 445,158 466,161 487,165 507,168 528,172 548,176 569,179 590,183 610,186 631,189 651,190 672,190 693,190 713,190 734,190 754,190 775,190 796,190 816,190 837,190 857,190 878,190 899,190 919,190 940,190 960,190 981,190 1002,190 1022,190 1043,190 1063,190 1084,190 1105,190 1120,190" fill="none" stroke="#007c73" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="651" cy="332" r="7" fill="#bf4a1f"/><text x="670" y="314" fill="#ab421f" font-weight="bold">Contact detected · 5.45 s</text>
+<circle cx="1120" cy="190" r="7" fill="#007c73"/><text x="1109" y="175" text-anchor="end" fill="#007c73" font-weight="bold">19.50 m</text>
+<text x="605" y="397" text-anchor="middle">Simulation time (s)</text></svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <edge id="main_w_c" from="west" to="center" type="urban_main" name="urban arterial west approach"/>
+    <edge id="main_c_e" from="center" to="east" type="urban_main" name="urban arterial east exit"/>
+    <edge id="main_e_c" from="east" to="center" type="urban_main" name="urban arterial east approach"/>
+    <edge id="main_c_w" from="center" to="west" type="urban_main" name="urban arterial west exit"/>
+    <edge id="side_s_c" from="south" to="center" type="urban_access" name="minor access south approach"/>
+    <edge id="side_c_n" from="center" to="north" type="urban_access" name="minor access north exit"/>
+    <edge id="side_n_c" from="north" to="center" type="urban_access" name="minor access north approach"/>
+    <edge id="side_c_s" from="center" to="south" type="urban_access" name="minor access south exit"/>
+</edges>

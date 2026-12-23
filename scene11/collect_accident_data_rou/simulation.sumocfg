@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <input>
+    <net-file value="scene.net.xml" />
+    <route-files value="carlavtypes.rou.xml,sumo.rou1.xml" />
+    <additional-files value="road.add.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="80" />
+    <step-length value="0.1" />
+  </time>
+  <processing>
+    <lateral-resolution value="0.25" />
+    <time-to-teleport value="-1" />
+    <collision.action value="warn" />
+    <collision.mingap-factor value="0" />
+  </processing>
+  <gui_only>
+    <start value="true" />
+    <gui-settings-file value="osm.view.xml" />
+  </gui_only>
+</configuration>
